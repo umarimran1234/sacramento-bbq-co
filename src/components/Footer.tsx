@@ -30,7 +30,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <details className="mt-14 border-t border-ink/10 pt-6">
+        {/* <details className="mt-14 border-t border-ink/10 pt-6">
           <summary className="cursor-pointer text-base font-semibold hover:text-brand">Photo credits, Wikimedia Commons</summary>
           <ul className="mt-4 grid gap-x-8 gap-y-2 text-base leading-relaxed text-ink/80 sm:grid-cols-2">
             {photoCredits.map((c) => (
@@ -45,7 +45,7 @@ export default function Footer() {
           <p className="mt-4 text-base leading-relaxed text-ink/70">
             Photos are illustrative stock images, not Sacramento BBQ Co.&apos;s own food. Used under their respective licenses.
           </p>
-        </details>
+        </details> */}
 
         <p className="mt-10 text-base font-medium text-ink/70">© {new Date().getFullYear()} {site.name}</p>
       </div>
